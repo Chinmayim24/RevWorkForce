@@ -1,0 +1,94 @@
+2026-02-09 14:30:06 INFO  com.revworkforce.service.LoginServiceImpl - Login attempt for EMP_ID: 21
+2026-02-09 14:30:07 INFO  com.revworkforce.service.LoginServiceImpl - Login successful for EMP_ID: 21
+2026-02-09 14:31:39 INFO  com.revworkforce.service.LeaveServiceImpl - Leave application submitted by EMP_ID: 21
+2026-02-10 09:48:07 INFO  com.revworkforce.service.LoginServiceImpl - Login attempt for EMP_ID: 20
+2026-02-10 09:48:08 INFO  com.revworkforce.service.LoginServiceImpl - Login successful for EMP_ID: 20
+2026-02-10 09:49:59 INFO  com.revworkforce.service.LeaveServiceImpl - Leave application submitted by EMP_ID: 20
+2026-02-10 09:52:15 INFO  com.revworkforce.service.LoginServiceImpl - Login attempt for EMP_ID: 10
+2026-02-10 09:52:16 WARN  com.revworkforce.service.LoginServiceImpl - Invalid login attempt for EMP_ID: 10
+2026-02-10 09:56:46 INFO  com.revworkforce.service.LoginServiceImpl - Login attempt for EMP_ID: 20
+2026-02-10 09:56:47 INFO  com.revworkforce.service.LoginServiceImpl - Login successful for EMP_ID: 20
+2026-02-10 09:57:13 INFO  com.revworkforce.service.LeaveServiceImpl - Leave application submitted by EMP_ID: 20
+2026-02-10 09:59:25 INFO  com.revworkforce.service.LoginServiceImpl - Login attempt for EMP_ID: 10
+2026-02-10 09:59:26 WARN  com.revworkforce.service.LoginServiceImpl - Invalid login attempt for EMP_ID: 10
+2026-02-10 09:59:42 INFO  com.revworkforce.service.LoginServiceImpl - Login attempt for EMP_ID: 10
+2026-02-10 09:59:43 INFO  com.revworkforce.service.LoginServiceImpl - Login successful for EMP_ID: 10
+2026-02-10 10:00:55 INFO  com.revworkforce.service.LoginServiceImpl - Login attempt for EMP_ID: 10
+2026-02-10 10:00:56 INFO  com.revworkforce.service.LoginServiceImpl - Login successful for EMP_ID: 10
+2026-02-10 10:01:23 INFO  com.revworkforce.service.LeaveServiceImpl - Approving leave for LEAVE_ID: 20
+2026-02-10 10:06:02 INFO  com.revworkforce.service.LoginServiceImpl - Login attempt for EMP_ID: 10
+2026-02-10 10:06:03 INFO  com.revworkforce.service.LoginServiceImpl - Login successful for EMP_ID: 10
+2026-02-10 10:06:42 INFO  com.revworkforce.service.LeaveServiceImpl - Approving leave for LEAVE_ID: 7
+2026-02-10 10:06:42 INFO  com.revworkforce.service.LeaveServiceImpl - Leave APPROVED successfully for LEAVE_ID: 7
+2026-02-10 10:07:14 INFO  com.revworkforce.service.LoginServiceImpl - Login attempt for EMP_ID: 20
+2026-02-10 10:07:15 INFO  com.revworkforce.service.LoginServiceImpl - Login successful for EMP_ID: 20
+2026-02-10 10:14:47 INFO  com.revworkforce.service.LoginServiceImpl - Login attempt for EMP_ID: 10
+2026-02-10 10:14:48 INFO  com.revworkforce.service.LoginServiceImpl - Login successful for EMP_ID: 10
+2026-02-10 10:15:23 INFO  com.revworkforce.service.LeaveServiceImpl - Approving leave for LEAVE_ID: 8
+2026-02-10 10:15:23 INFO  com.revworkforce.service.LeaveServiceImpl - Leave APPROVED successfully for LEAVE_ID: 8
+2026-02-10 10:16:54 INFO  com.revworkforce.service.LoginServiceImpl - Login attempt for EMP_ID: 20
+2026-02-10 10:16:55 INFO  com.revworkforce.service.LoginServiceImpl - Login successful for EMP_ID: 20
+2026-02-10 10:17:49 INFO  com.revworkforce.service.LeaveServiceImpl - Leave application submitted by EMP_ID: 20
+2026-02-10 10:20:46 INFO  com.revworkforce.service.LoginServiceImpl - Login attempt for EMP_ID: 10
+2026-02-10 10:20:47 INFO  com.revworkforce.service.LoginServiceImpl - Login successful for EMP_ID: 10
+2026-02-10 10:21:00 INFO  com.revworkforce.service.LeaveServiceImpl - Rejecting leave for LEAVE_ID: 9
+2026-02-10 10:21:00 INFO  com.revworkforce.service.LeaveServiceImpl - Leave REJECTED successfully for LEAVE_ID: 9
+2026-02-10 10:22:33 INFO  com.revworkforce.service.LoginServiceImpl - Login attempt for EMP_ID: 10
+2026-02-10 10:22:34 INFO  com.revworkforce.service.LoginServiceImpl - Login successful for EMP_ID: 10
+2026-02-10 10:23:06 INFO  com.revworkforce.service.LoginServiceImpl - Login attempt for EMP_ID: 20
+2026-02-10 10:23:07 INFO  com.revworkforce.service.LoginServiceImpl - Login successful for EMP_ID: 20
+2026-02-10 10:23:33 INFO  com.revworkforce.service.LeaveServiceImpl - Leave application submitted by EMP_ID: 20
+2026-02-10 10:23:59 INFO  com.revworkforce.service.LeaveServiceImpl - Leave application submitted by EMP_ID: 20
+2026-02-10 10:24:39 INFO  com.revworkforce.service.LoginServiceImpl - Login attempt for EMP_ID: 10
+2026-02-10 10:24:40 INFO  com.revworkforce.service.LoginServiceImpl - Login successful for EMP_ID: 10
+2026-02-10 10:25:03 INFO  com.revworkforce.service.LeaveServiceImpl - Approving leave for LEAVE_ID: 10
+2026-02-10 10:25:03 INFO  com.revworkforce.service.LeaveServiceImpl - Leave APPROVED successfully for LEAVE_ID: 10
+2026-02-10 10:25:16 INFO  com.revworkforce.service.LeaveServiceImpl - Rejecting leave for LEAVE_ID: 11
+2026-02-10 10:25:16 INFO  com.revworkforce.service.LeaveServiceImpl - Leave REJECTED successfully for LEAVE_ID: 11
+2026-02-10 10:25:44 INFO  com.revworkforce.service.LoginServiceImpl - Login attempt for EMP_ID: 20
+2026-02-10 10:25:45 INFO  com.revworkforce.service.LoginServiceImpl - Login successful for EMP_ID: 20
+2026-02-10 13:43:59 INFO  com.revworkforce.service.LoginServiceImpl - Login attempt for EMP_ID: 20
+2026-02-10 13:43:59 INFO  com.revworkforce.service.LoginServiceImpl - Login successful for EMP_ID: 20
+2026-02-10 14:05:36 INFO  com.revworkforce.service.LoginServiceImpl - Login attempt for EMP_ID: 20
+2026-02-10 14:05:36 WARN  com.revworkforce.service.LoginServiceImpl - Invalid login attempt for EMP_ID: 20
+2026-02-10 14:05:51 INFO  com.revworkforce.service.LoginServiceImpl - Login attempt for EMP_ID: 20
+2026-02-10 14:05:52 INFO  com.revworkforce.service.LoginServiceImpl - Login successful for EMP_ID: 20
+2026-02-10 14:06:25 INFO  com.revworkforce.service.LeaveServiceImpl - Leave application submitted by EMP_ID: 20
+2026-02-10 14:13:38 INFO  com.revworkforce.service.LoginServiceImpl - Login attempt for EMP_ID: 20
+2026-02-10 14:13:38 WARN  com.revworkforce.service.LoginServiceImpl - Invalid login attempt for EMP_ID: 20
+2026-02-10 14:14:38 INFO  com.revworkforce.service.LoginServiceImpl - Login attempt for EMP_ID: 10
+2026-02-10 14:14:39 WARN  com.revworkforce.service.LoginServiceImpl - Invalid login attempt for EMP_ID: 10
+2026-02-10 14:15:24 INFO  com.revworkforce.service.LoginServiceImpl - Login attempt for EMP_ID: 20
+2026-02-10 14:15:24 INFO  com.revworkforce.service.LoginServiceImpl - Login successful for EMP_ID: 20
+2026-02-10 14:15:51 INFO  com.revworkforce.service.LeaveServiceImpl - Leave application submitted by EMP_ID: 20
+2026-02-10 14:20:40 INFO  com.revworkforce.service.LeaveServiceImpl - Leave application submitted by EMP_ID: 20
+2026-02-10 14:21:54 INFO  com.revworkforce.service.LoginServiceImpl - Login attempt for EMP_ID: 10
+2026-02-10 14:21:54 INFO  com.revworkforce.service.LoginServiceImpl - Login successful for EMP_ID: 10
+2026-02-10 14:23:22 INFO  com.revworkforce.service.LeaveServiceImpl - Approving leave for LEAVE_ID: 13
+2026-02-10 14:23:22 INFO  com.revworkforce.service.LeaveServiceImpl - Leave APPROVED successfully for LEAVE_ID: 13
+2026-02-10 14:26:39 INFO  com.revworkforce.service.LeaveServiceImpl - Approving leave for LEAVE_ID: 14
+2026-02-10 14:26:39 INFO  com.revworkforce.service.LeaveServiceImpl - Leave APPROVED successfully for LEAVE_ID: 14
+2026-02-10 14:26:51 INFO  com.revworkforce.service.LeaveServiceImpl - Rejecting leave for LEAVE_ID: 112
+2026-02-10 14:27:20 INFO  com.revworkforce.service.LeaveServiceImpl - Rejecting leave for LEAVE_ID: 12
+2026-02-10 14:27:20 INFO  com.revworkforce.service.LeaveServiceImpl - Leave REJECTED successfully for LEAVE_ID: 12
+2026-02-10 14:27:44 INFO  com.revworkforce.service.LoginServiceImpl - Login attempt for EMP_ID: 20
+2026-02-10 14:27:45 INFO  com.revworkforce.service.LoginServiceImpl - Login successful for EMP_ID: 20
+2026-02-10 16:50:09 INFO  com.revworkforce.service.LoginServiceImpl - Login attempt for EMP_ID: 20
+2026-02-10 16:50:10 INFO  com.revworkforce.service.LoginServiceImpl - Login successful for EMP_ID: 20
+2026-02-10 16:50:50 INFO  com.revworkforce.service.LeaveServiceImpl - Leave application submitted by EMP_ID: 20
+2026-02-10 16:51:28 INFO  com.revworkforce.service.LoginServiceImpl - Login attempt for EMP_ID: 20
+2026-02-10 16:51:29 INFO  com.revworkforce.service.LoginServiceImpl - Login successful for EMP_ID: 20
+2026-02-10 16:52:18 INFO  com.revworkforce.service.LeaveServiceImpl - Leave application submitted by EMP_ID: 20
+2026-02-10 16:52:53 INFO  com.revworkforce.service.LeaveServiceImpl - Leave application submitted by EMP_ID: 20
+2026-02-10 16:53:09 INFO  com.revworkforce.service.LoginServiceImpl - Login attempt for EMP_ID: 10
+2026-02-10 16:53:10 WARN  com.revworkforce.service.LoginServiceImpl - Invalid login attempt for EMP_ID: 10
+2026-02-10 16:53:36 INFO  com.revworkforce.service.LoginServiceImpl - Login attempt for EMP_ID: 10
+2026-02-10 16:53:37 INFO  com.revworkforce.service.LoginServiceImpl - Login successful for EMP_ID: 10
+2026-02-10 16:54:24 INFO  com.revworkforce.service.LeaveServiceImpl - Approving leave for LEAVE_ID: 17
+2026-02-10 16:54:24 INFO  com.revworkforce.service.LeaveServiceImpl - Leave APPROVED successfully for LEAVE_ID: 17
+2026-02-10 16:55:27 INFO  com.revworkforce.service.LeaveServiceImpl - Rejecting leave for LEAVE_ID: 15
+2026-02-10 16:55:27 INFO  com.revworkforce.service.LeaveServiceImpl - Leave REJECTED successfully for LEAVE_ID: 15
+2026-02-10 16:55:39 INFO  com.revworkforce.service.LeaveServiceImpl - Rejecting leave for LEAVE_ID: 16
+2026-02-10 16:55:40 INFO  com.revworkforce.service.LeaveServiceImpl - Leave REJECTED successfully for LEAVE_ID: 16
+2026-02-10 16:57:29 INFO  com.revworkforce.service.LoginServiceImpl - Login attempt for EMP_ID: 20
+2026-02-10 16:57:30 INFO  com.revworkforce.service.LoginServiceImpl - Login successful for EMP_ID: 20
